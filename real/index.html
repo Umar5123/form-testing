@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Real Estate</title>
+    <!-- FONT AWESOME -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container header-container">
+        <div class="logo">
+          <img
+            src="images/hero-log/Group 9679.png"
+            alt="Modern Real Estate Logo"
+          />
+          <!-- <span>MODERN</span> -->
+        </div>
+
+        <nav class="navbar">
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Featured</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button class="saved-search">🔍 Saved Search</button>
+          <button class="login-btn">Login</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===============================================================
+     -------------------------SECTION HERO--------------------------
+    ==================================================================-->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-inner">
+          <!-- Hero Heading -->
+          <div class="hero-text-card">
+            <h1 class="heading-primary">Let’s find your dream home</h1>
+            <p>
+              Building award-winning properties across London, UK and the world
+            </p>
+          </div>
+
+          <!-- Tabs -->
+          <nav class="tabs" role="tablist">
+            <button class="tab active" aria-selected="true">Buy</button>
+            <button class="tab" aria-selected="false">Sell</button>
+            <button class="tab" aria-selected="false">Rent</button>
+          </nav>
+
+          <!-- Search Card (unchanged structure) -->
+          <div class="search-card">
+            <div class="search-card-details">
+              <span>city/street</span>
+              <p>entry city</p>
+            </div>
+            <div class="search-card-details">
+              <span>apartment type</span>
+              <p>deluxe portion</p>
+            </div>
+            <div class="search-card-details">
+              <span>price range</span>
+              <p>mini price - max price</p>
+            </div>
+            <button class="advance-filter">+ Advance Filter</button>
+            <button class="search-btn">Search</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===============================================================
+     -------------------------SECTION ABOUT--------------------------
+    ==================================================================-->
+    <section class="about">
+      <div class="container">
+        <div class="heading-wrapper">
+          <h2 class="heading-secondary">
+            HI, what do you want to your
+            <span class="highlight-bright">dream apartment</span>
+          </h2>
+          <span>Select an apartment type below to begin</span>
+        </div>
+        <div class="about-inner">
+          <div class="about-card">
+            <div class="about-card-image">
+              <img src="images/about/top_.jpg" alt="" />
+            </div>
+            <span>deluxe portion</span>
+          </div>
+
+          <div class="about-card">
+            <div class="about-card-image">
+              <img src="images/about/delux.jpg" alt="" />
+            </div>
+            <span>double height</span>
+          </div>
+
+          <div class="about-card">
+            <div class="about-card-image">
+              <img src="images/about/top_.jpg" alt="" />
+            </div>
+            <span>penthouse</span>
+          </div>
+
+          <div class="about-card">
+            <div class="about-card-image">
+              <img src="images/about/studio.jpg" alt="" />
+            </div>
+            <span>the studio</span>
+          </div>
+        </div>
+
+        <button class="btn-continue">Continue</button>
+      </div>
+    </section>
+
+    <!-- ===============================================================
+     -------------------------SECTION FEATURED--------------------------
+    ==================================================================-->
+    <section class="feature">
+      <div class="container">
+        <div class="heading-wrapper">
+          <h2 class="heading-secondary">featured apartment</h2>
+          <p>
+            the most frequently searched andmost populer apartment of the
+            application will be in the list
+          </p>
+        </div>
+
+        <div class="cards-box">
+          <div class="card">
+            <img
+              class="apartment-image"
+              src="images/featured/Mask Group 1.jpg"
+              alt="Property 1"
+            />
+            <span class="distance">1.2 km away</span>
+            <span class="apartment-for">for rent</span>
+
+            <!-- customer photo -->
+            <div class="customer">
+              <img src="images/featured/person 1.jpg" alt="" />
+            </div>
+
+            <!-- apartment location -->
+            <div class="apartment-location">
+              <i class="location-icon fa-solid fa-location-dot"></i>
+              <span>Knightsbridge</span>
+            </div>
+
+            <!-- price -->
+            <div class="price highlight-dark">$2,500</div>
+            <h4 class="heading-fourth">apartment londond</h4>
+            <p>
+              beautiful huge 1 family house in heart of westbury newly renovated
+              with new furniture
+            </p>
+
+            <!-- apartment details -->
+            <div class="apartment-details">
+              <div class="apartment-details-inner">
+                <div class="facilitie">
+                  <span class="highlight-bright">2</span>
+                  <i class="fa-solid fa-hospital"></i>
+                  <p>bedrooms</p>
+                </div>
+
+                <div class="facilitie">
+                  <span class="highlight-bright">2</span>
+                  <i class="fa-solid fa-bath"></i>
+                  <p>bathrooms</p>
+                </div>
+
+                <div class="facilitie">
+                  <span class="highlight-bright">1776</span>
+                  <i class="fa-regular fa-square"></i>
+                  <p>squre ft</p>
+                </div>
+              </div>
+
+              <!-- social icon -->
+              <div class="social-icon">
+                <div class="icon-box">
+                  <i class="icon fa-solid fa-arrows-to-dot"></i>
+                </div>
+                <div class="icon-box active">
+                  <i class="icon fa-solid fa-heart"></i>
+                </div>
+                <div class="icon-box">
+                  <i class="icon fa-solid fa-circle-plus"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!--================================
+          ------------- CARD SECOND------------
+          =================================== -->
+          <div class="card">
+            <img
+              class="apartment-image"
+              src="images/featured/Mask Group 2.jpg"
+              alt="Property 2"
+            />
+            <span class="distance">20 km away</span>
+            <span class="apartment-for">for sell</span>
+            <!-- customer photo -->
+            <div class="customer">
+              <img src="images/featured/person 2.jpg" alt="" />
+            </div>
+
+            <!-- apartment location -->
+            <div class="apartment-location">
+              <i class="location-icon fa-solid fa-location-dot"></i>
+              <span>Belmont Gardens, Chicago</span>
+            </div>
+
+            <!-- price -->
+            <div class="price highlight-dark">$30000</div>
+            <h4 class="heading-fourth">studio apartment</h4>
+            <p>
+              beautiful huge 1 family house in heart of westbury newly renovated
+              with new furniture
+            </p>
+
+            <!-- apartment details -->
+            <div class="apartment-details">
+              <div class="apartment-details-inner">
+                <div class="facilitie">
+                  <span class="highlight-bright">3</span>
+                  <i class="fa-solid fa-hospital"></i>
+                  <p>bedrooms</p>
+                </div>
+
+                <div class="facilitie">
+                  <span class="highlight-bright">2</span>
+                  <i class="fa-solid fa-bath"></i>
+                  <p>bathrooms</p>
+                </div>
+
+                <div class="facilitie">
+                  <span class="highlight-bright">2500</span>
+                  <i class="fa-regular fa-square"></i>
+                  <p>squre ft</p>
+                </div>
+              </div>
+
+              <!-- social icon -->
+              <div class="social-icon">
+                <div class="icon-box">
+                  <i class="icon fa-solid fa-arrows-to-dot"></i>
+                </div>
+                <div class="icon-box active">
+                  <i class="icon fa-solid fa-heart"></i>
+                </div>
+                <div class="icon-box">
+                  <i class="icon fa-solid fa-circle-plus"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!--================================
+          ------------- CARD THREE------------
+          =================================== -->
+          <div class="card">
+            <img
+              class="apartment-image"
+              src="images/featured/Mask Group 3.jpg"
+              alt="Property 1"
+            />
+            <span class="distance">5.6 km away</span>
+            <span class="apartment-for">for rent</span>
+            <!-- customer photo -->
+            <div class="customer">
+              <img src="images/featured/person 3.jpg" alt="" />
+            </div>
+
+            <!-- apartment location -->
+            <div class="apartment-location">
+              <i class="location-icon fa-solid fa-location-dot"></i>
+              <span>Timber Yard, Birmingham City Centre, B5</span>
+            </div>
+
+            <!-- price -->
+            <div class="price highlight-dark">$379000</div>
+            <h4 class="heading-fourth">Galliard Homes Apartment</h4>
+            <p>
+              this fabulous two bedroom duplex apartment Will be close to some
+              of the best local haunts and venues the city has to offer.
+            </p>
+
+            <!-- apartment details -->
+            <div class="apartment-details">
+              <div class="apartment-details-inner">
+                <div class="facilitie">
+                  <span class="highlight-bright">2</span>
+                  <i class="fa-solid fa-hospital"></i>
+                  <p>bedrooms</p>
+                </div>
+
+                <div class="facilitie">
+                  <span class="highlight-bright">2</span>
+                  <i class="fa-solid fa-bath"></i>
+                  <p>bathrooms</p>
+                </div>
+
+                <div class="facilitie">
+                  <span class="highlight-bright">1776</span>
+                  <i class="fa-regular fa-square"></i>
+                  <p>squre ft</p>
+                </div>
+              </div>
+
+              <!-- social icon -->
+              <div class="social-icon">
+                <div class="icon-box">
+                  <i class="icon fa-solid fa-arrows-to-dot"></i>
+                </div>
+                <div class="icon-box active">
+                  <i class="icon fa-solid fa-heart"></i>
+                </div>
+                <div class="icon-box">
+                  <i class="icon fa-solid fa-circle-plus"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===============================================================
+     -------------------------SECTION PLANS--------------------------
+    ==================================================================-->
+    <section class="plans">
+      <div class="container">
+        <div class="heading-wrapper">
+          <h2 class="heading-secondary">apartment plans</h2>
+          <div class="button-group">
+            <button class="plans-btn">the studio</button
+            ><button class="plans-btn plans-btn-active">deluxe portion</button
+            ><button class="plans-btn">penthouse</button
+            ><button class="plans-btn">double height</button>
+            <button class="plans-btn">top Garden</button>
+          </div>
+        </div>
+
+        <div class="plans-inner">
+          <div class="plans-text">
+            <h3 class="heading-tertiry">deluxe portion</h3>
+            <p class="plans-description">
+              Boasting chic interiors, three private balconies and a remarkable
+              terrace, this two bedroom apartment will epitomise complete
+              luxury. Not only will residents benefit from a superb location in
+              the heart of Shoreditch, but they will also enjoy unrivalled
+              facilities and a 24-hour bespoke concierge.
+            </p>
+            <p class="info">
+              total area <span class="divider"></span> 200 square ft
+            </p>
+            <p class="info">
+              total area <span class="divider"></span> 200 square ft
+            </p>
+            <p class="info">
+              total area <span class="divider"></span> 200 square ft
+            </p>
+            <p class="info">
+              total area <span class="divider"></span> 200 square ft
+            </p>
+            <p class="info">
+              total area <span class="divider"></span> 200 square ft
+            </p>
+          </div>
+          <div class="plans-image-box">
+            <img src="images/about/Image 6.png" alt="map of the buliding" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===============================================================
+     -------------------------SECTION CTA--------------------------
+    ==================================================================-->
+    <section class="cta">
+      <div class="container">
+        <div class="cta-inner">
+          <div class="cta-content">
+            <h2 class="heading-secondary">
+              <span class="w-one">Buy</span> Dream Apartment In
+              <span class="highlight">Prime location</span>
+            </h2>
+            <a href="#" class="cta-button">See All Apartment</a>
+          </div>
+
+          <div class="image-wrapper">
+            <img
+              src="images/featured/Union 2.jpg"
+              alt="decoration image"
+              class="doted-image"
+            />
+            <div class="cta-images">
+              <img
+                src="images/featured/dream location.png"
+                alt="Main Apartment"
+                class="main-img"
+              />
+              <div class="overlay-video">
+                <img
+                  src="images/featured/delux2.png"
+                  alt="Overlay"
+                  class="overlay-img"
+                />
+                <div class="play-button">&#9658;</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===============================================================
+     -------------------------SECTION APARTMENTS--------------------------
+    ==================================================================-->
+    <section class="apartments">
+      <div class="container">
+        <div class="heading-wrapper">
+          <button class="plans-btn plans-btn-active mb">apartments</button>
+          <h2 class="heading-secondary">featured listings</h2>
+        </div>
+        <div class="apartment-inner">
+          <div class="apartments-card">
+            <div class="apartment-icon-box">
+              <i class="apartments-icon fa-solid fa-car"></i>
+            </div>
+            <h5 class="heading-fifth">parking space</h5>
+          </div>
+
+          <!-- =====================
+             ---APARTMENTS-CARD-2----
+            ======================-->
+          <div class="apartments-card">
+            <div class="apartment-icon-box">
+              <i class="apartments-icon fa-solid fa-water-ladder"></i>
+            </div>
+            <h5 class="heading-fifth">swimming pool</h5>
+          </div>
+
+          <!-- =====================
+             ---APARTMENTS-CARD-3----
+            ======================-->
+          <div class="apartments-card hover-stat">
+            <div class="apartment-icon-box">
+              <i class="apartments-icon fa-solid fa-shield-halved"></i>
+            </div>
+            <h5 class="heading-fifth">private security</h5>
+          </div>
+
+          <!-- =====================
+             ---APARTMENTS-CARD-4----
+            ======================-->
+          <div class="apartments-card">
+            <div class="apartment-icon-box">
+              <i class="apartments-icon fa-solid fa-stethoscope"></i>
+            </div>
+            <h5 class="heading-fifth">medical center</h5>
+          </div>
+
+          <!-- =====================
+             ---APARTMENTS-CARD-5----
+            ======================-->
+          <div class="apartments-card">
+            <div class="apartment-icon-box">
+              <i class="apartments-icon fa-solid fa-book"></i>
+            </div>
+            <h5 class="heading-fifth">library area</h5>
+          </div>
+
+          <!-- =====================
+             ---APARTMENTS-CARD-6----
+            ======================-->
+          <div class="apartments-card">
+            <div class="apartment-icon-box">
+              <i class="apartments-icon fa-solid fa-bed"></i>
+            </div>
+            <h5 class="heading-fifth">king size beds</h5>
+          </div>
+
+          <!-- =====================
+             ---APARTMENTS-CARD-7----
+            ======================-->
+          <div class="apartments-card">
+            <div class="apartment-icon-box">
+              <i class="apartments-icon fa-solid fa-house"></i>
+            </div>
+            <h5 class="heading-fifth">smart home</h5>
+          </div>
+
+          <!-- =====================
+             ---APARTMENTS-CARD-8----
+            ======================-->
+          <div class="apartments-card">
+            <div class="apartment-icon-box">
+              <i class="apartments-icon fa-solid fa-baseball-bat-ball"></i>
+            </div>
+            <h5 class="heading-fifth">kids playland</h5>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===============================================================
+     -------------------------SECTION FAQ--------------------------
+    ==================================================================-->
+    <section class="faq">
+      <div class="container">
+        <div class="heading-wrapper">
+          <h2 class="heading-secondary">frequently asked questions</h2>
+        </div>
+        <div class="faq-inner">
+          <div class="faq-box mb">
+            <div class="question-open">
+              <button class="btn-open" type="button">
+                What the First Step of the Dream Apartment buying process ?
+                <div class="faq-icon">
+                  <i class="fa-solid fa-minus"></i>
+                </div>
+              </button>
+              <p class="answer">
+                First, you need to know how much you can borrow, knowing how
+                much home you can afford narrows down online apartment searching
+                to suitable Properties , thus no time is Wasted considering
+                apartment that are not within your dream and budget.
+              </p>
+            </div>
+          </div>
+          <div class="question-close">
+            <button class="btn-close" type="button">
+              How long does It take to buy apartment ?
+              <div class="faq-icon">
+                <i class="fa-solid fa-plus"></i>
+              </div>
+            </button>
+          </div>
+          <div class="question-close">
+            <button class="btn-close" type="button">
+              How much do I need for a down payment ?
+              <div class="faq-icon">
+                <i class="fa-solid fa-plus"></i>
+              </div>
+            </button>
+          </div>
+          <div class="question-close">
+            <button class="btn-close" type="button">
+              What is a buyer's market ?
+              <div class="faq-icon">
+                <i class="fa-solid fa-plus"></i>
+              </div>
+            </button>
+          </div>
+
+          <div class="question-close">
+            <button class="btn-close" type="button">
+              What is popular in Apartment ?
+              <div class="faq-icon">
+                <i class="fa-solid fa-plus"></i>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===============================================================
+     -------------------------SECTION FOOTER--------------------------
+    ==================================================================-->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-col footer-brand">
+            <div class="footer-logo">
+              <img src="images/hero-log/Group 9679.png" alt="Modern Logo" />
+            </div>
+            <p>The most beautiful exclusive properties and luxury apartments</p>
+            <div class="footer-social">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-telegram-plane"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4>Useful Links</h4>
+            <ul>
+              <li><a href="#">About</a></li>
+              <li><a href="#">Partners</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Help?</h4>
+            <ul>
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Terms &amp; Condition</a></li>
+              <li><a href="#">Policy</a></li>
+              <li><a href="#">Privacy</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Address</h4>
+            <p>113-114 Old Brompton Road</p>
+            <p>SW7 3LE LONDON, UNITED KINGDOM</p>
+            <p>website: www.modern.com</p>
+            <p>mobile</p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© Copyright 2021. modern.com</p>
+          <div class="footer-bottom-links">
+            <a href="#">Terms &amp; Condition</a>
+            <a href="#">Privacy Policy</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <form action="https://api.web3forms.com/submit" method="POST">
+  <input type="hidden" name="access_key" value="479d154f-8c98-4346-8939-2a2aecc3fce6">
+
+  <input type="text" name="name" placeholder="Your Name" required>
+  <input type="email" name="email" placeholder="Your Email" required>
+  <textarea name="message" placeholder="Your Message" required></textarea>
+
+  <!-- Correct honeypot field -->
+  <input type="text" name="botcheck" style="display:none" autocomplete="off" tabindex="-1">
+
+  <!-- Optional redirect -->
+  <input type="hidden" name="redirect" value="https://yourdomain.com/thank-you.html">
+
+  <button type="submit">Send</button>
+</form>
+
+  </body>
+</html>
